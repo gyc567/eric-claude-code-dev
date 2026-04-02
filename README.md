@@ -25,6 +25,19 @@ Compound Engineering: github.com/EveryInc/compound-engineering-plugin
 
 ---
 
+## 新手教程
+
+每个项目都有详细的入门教程：
+
+| 教程 | 内容 |
+|------|------|
+| [gstack 教程](tutorials/gstack-tutorial.md) | YC CEO 的软件工厂，15 个专业角色 |
+| [Superpowers 教程](tutorials/superpowers-tutorial.md) | 完整开发工作流，技能自动触发 |
+| [Compound Engineering 教程](tutorials/compound-engineering-tutorial.md) | 复利工程，每次工作让下次更容易 |
+| [Everything Claude Code 教程](tutorials/everything-claude-code-tutorial.md) | Token 优化，记忆持久化 |
+
+从 gstack 教程开始，它是最完整的入门指南！
+
 ## 这三个项目是什么？
 
 ### 1. gstack — Y Combinator CEO 的软件工厂
